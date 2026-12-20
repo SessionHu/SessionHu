@@ -24,7 +24,7 @@
 
 <div align="center">
   <a href="https://github.com/SessionHu/">
-    <img width="780" alt="skillicons" src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,sass,c,d,java,linux,debian,firefox,react,jquery,vite,nodejs,webpack,maven,opensource,git,vim,dn42,nginx,podman,docker,ffmpeg,cloudflare&theme=light&perline=9" />
+    <img width="780" alt="skillicons" src="https://skillicons.sess.moe/api/icons?i=html,css,js,ts,sass,c,d,java,linux,debian,firefox,react,jquery,vite,nodejs,webpack,maven,opensource,git,vim,dn42,nginx,podman,docker,ffmpeg,cloudflare&theme=light&perline=9" />
   </a>
 </div>
 
